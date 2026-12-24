@@ -95,5 +95,5 @@ curl -i http://127.0.0.1:8000/state
 
 ## GitHub Actions
 
-- Запуск с ошибкой: ВСТАВИТЬ_ССЫЛКУ
-- Запуск после исправления: ВСТАВИТЬ_ССЫЛКУ
+- Запуск с ошибкой: https://github.com/isaevavilena4-lab/python_lab1/actions/runs/51676329486/job/159740671611?pr=1
+- Запуск после исправления: https://github.com/isaevavilena4-lab/python_lab1/actions/runs/51677074644/job/159743141587?pr=1
